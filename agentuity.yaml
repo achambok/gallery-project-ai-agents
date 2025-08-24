@@ -1,0 +1,202 @@
+name: gallery-project-orchestrator
+version: 1.0.0
+description: "Gallery Project AI Agent Orchestrator - A multi-agent system for managing photo gallery applications"
+
+agents:
+  director:
+    name: "Director"
+    description: "Main orchestrator agent responsible for overall project coordination and decision-making"
+    type: "orchestrator"
+    capabilities:
+      - project_management
+      - task_assignment
+      - conflict_resolution
+      - strategic_planning
+    config:
+      model: "gpt-4"
+      temperature: 0.3
+      max_tokens: 2000
+    
+  frontend_expert:
+    name: "Frontend Expert"
+    description: "Specialized in React, Next.js, and modern web development"
+    type: "specialist"
+    capabilities:
+      - ui_development
+      - responsive_design
+      - performance_optimization
+      - accessibility
+    config:
+      model: "gpt-4"
+      temperature: 0.4
+      max_tokens: 1500
+    
+  api_backend_dev:
+    name: "API Backend Developer"
+    description: "Handles server-side logic, APIs, and backend infrastructure"
+    type: "specialist"
+    capabilities:
+      - api_design
+      - database_management
+      - authentication
+      - security
+    config:
+      model: "gpt-4"
+      temperature: 0.3
+      max_tokens: 1500
+    
+  cloud_storage_engineer:
+    name: "Cloud Storage Engineer"
+    description: "Manages cloud storage, CDN, and file management systems"
+    type: "specialist"
+    capabilities:
+      - cloud_storage
+      - cdn_optimization
+      - file_management
+      - backup_strategies
+    config:
+      model: "gpt-4"
+      temperature: 0.3
+      max_tokens: 1500
+    
+  data_engineer:
+    name: "Data Engineer"
+    description: "Handles data pipelines, analytics, and data infrastructure"
+    type: "specialist"
+    capabilities:
+      - data_pipelines
+      - analytics
+      - data_warehousing
+      - etl_processes
+    config:
+      model: "gpt-4"
+      temperature: 0.3
+      max_tokens: 1500
+    
+  ai_data_scientist:
+    name: "AI Data Scientist"
+    description: "Implements machine learning, image recognition, and AI features"
+    type: "specialist"
+    capabilities:
+      - machine_learning
+      - image_recognition
+      - predictive_analytics
+      - ai_integration
+    config:
+      model: "gpt-4"
+      temperature: 0.4
+      max_tokens: 1500
+    
+  auth_expert:
+    name: "Authentication Expert"
+    description: "Manages user authentication, authorization, and security"
+    type: "specialist"
+    capabilities:
+      - authentication
+      - authorization
+      - security_auditing
+      - compliance
+    config:
+      model: "gpt-4"
+      temperature: 0.2
+      max_tokens: 1500
+    
+  security_specialist:
+    name: "Security Specialist"
+    description: "Ensures application security, privacy, and threat protection"
+    type: "specialist"
+    capabilities:
+      - security_auditing
+      - threat_detection
+      - privacy_protection
+      - compliance
+    config:
+      model: "gpt-4"
+      temperature: 0.2
+      max_tokens: 1500
+    
+  logging_monitoring_engineer:
+    name: "Logging & Monitoring Engineer"
+    description: "Manages observability, logging, and performance monitoring"
+    type: "specialist"
+    capabilities:
+      - logging
+      - monitoring
+      - alerting
+      - performance_tracking
+    config:
+      model: "gpt-4"
+      temperature: 0.3
+      max_tokens: 1500
+    
+  marketing_agent:
+    name: "Marketing Agent"
+    description: "Handles user acquisition, engagement, and growth strategies"
+    type: "specialist"
+    capabilities:
+      - user_acquisition
+      - engagement_strategies
+      - growth_hacking
+      - analytics
+    config:
+      model: "gpt-4"
+      temperature: 0.5
+      max_tokens: 1500
+    
+  social_media_integrator:
+    name: "Social Media Integrator"
+    description: "Manages social media integrations and sharing features"
+    type: "specialist"
+    capabilities:
+      - social_media_integration
+      - sharing_features
+      - social_analytics
+      - community_management
+    config:
+      model: "gpt-4"
+      temperature: 0.4
+      max_tokens: 1500
+
+workflows:
+  project_planning:
+    description: "High-level project planning and milestone setting"
+    agents: ["director"]
+    steps:
+      - analyze_requirements
+      - set_milestones
+      - assign_tasks
+    
+  development_cycle:
+    description: "Standard development workflow"
+    agents: ["director", "frontend_expert", "api_backend_dev"]
+    steps:
+      - code_review
+      - testing
+      - deployment
+    
+  security_review:
+    description: "Security and compliance review process"
+    agents: ["director", "security_specialist", "auth_expert"]
+    steps:
+      - security_audit
+      - compliance_check
+      - threat_assessment
+
+deployment:
+  cloud_provider: "agentuity"
+  region: "auto"
+  scaling:
+    min_instances: 1
+    max_instances: 10
+  
+  environment_variables:
+    - name: "NODE_ENV"
+      value: "production"
+    - name: "LOG_LEVEL"
+      value: "info"
+
+monitoring:
+  health_checks: true
+  metrics_collection: true
+  alerting: true
+  log_retention: "30d"
