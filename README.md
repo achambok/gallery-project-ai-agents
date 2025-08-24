@@ -281,3 +281,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Ready to deploy your AI agents?** 🚀
 
 Run `./deploy.sh` to get started, or visit [https://agentuity.dev](https://agentuity.dev) for more information.
+# gallery-project-ai-agents
